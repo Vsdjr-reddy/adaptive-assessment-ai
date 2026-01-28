@@ -1,0 +1,9 @@
+streamlit
+fastapi
+uvicorn
+requests
+python-dotenv
+openai
+pdfplumber
+pydantic
+matplotlib
