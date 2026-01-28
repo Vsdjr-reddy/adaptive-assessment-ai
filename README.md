@@ -96,3 +96,82 @@ adaptive-ai/
 ├── profile1.png
 ├── student_data.json
 └── README.md
+```
+---
+How to Run the Project Locally
+
+Follow the steps below to run the Adaptive Assessment AI system on your local machine.
+
+Step 1: Clone the Repository
+
+-git clone https://github.com/YOUR_USERNAME/adaptive-assessment-ai.git
+ cd adaptive-assessment-ai
+
+
+
+
+Step 2: Create a Virtual Environment
+
+-python3 -m venv .venv
+
+-Activate it:
+
+-macOS / Linux
+
+ source .venv/bin/activate
+
+-Windows
+
+ .venv\Scripts\activate
+
+
+
+
+Step 3: Install Required Packages
+
+-pip install -r requirements.txt
+
+
+
+
+Step 4: Configure Environment Variables
+
+-Create a file named .env in the project root directory and add:
+
+  OPENROUTER_API_KEY=your_openrouter_api_key
+
+
+
+
+
+Step 5: Run the Backend Server
+
+-Start the FastAPI backend:
+
+  uvicorn app.main:app --reload --port 8001
+
+-The backend API will be available at:
+
+  http://127.0.0.1:8001
+
+
+
+
+Step 6: Run the Frontend Application
+
+-Open a new terminal (keep the backend running), then execute:
+
+  streamlit run streamlit_app.py
+
+-The frontend interface will open automatically in your browser at:
+
+  http://localhost:8501
+
+Step 7: Test the Full Flow
+	1.	Log in as a student
+	2.	Open the dashboard
+	3.	Upload an answered question paper (PDF)
+	4.	View detected weak concepts
+	5.	Attempt the AI-generated adaptive quiz
+	6.	View results and performance summary
+---
